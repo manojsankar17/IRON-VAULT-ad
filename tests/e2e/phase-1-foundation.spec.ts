@@ -15,7 +15,7 @@ test.describe("Phase 1 foundation", () => {
     await page.goto("/");
 
     await expect(
-      page.getByRole("heading", { level: 1, name: /build your legacy/i }),
+      page.getByRole("heading", { level: 1, name: /built by discipline/i }),
     ).toBeVisible();
     await expect(
       page.getByText("Fictional demonstration website").first(),
