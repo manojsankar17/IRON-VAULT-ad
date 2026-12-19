@@ -1,0 +1,107 @@
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    background: var(--iv-background);
+  }
+
+  body {
+    @apply bg-background font-body text-foreground antialiased;
+    min-height: 100dvh;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--iv-lime);
+    color: var(--iv-background);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--iv-focus);
+    outline-offset: 4px;
+  }
+
+  :where(a, button, input, select, textarea, summary) {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .type-display {
+    font-family: var(--font-display);
+    font-size: var(--iv-text-display);
+    font-weight: 800;
+    font-stretch: 112%;
+    letter-spacing: -0.045em;
+    line-height: 0.9;
+    text-wrap: balance;
+    text-transform: uppercase;
+  }
+
+  .type-heading {
+    font-family: var(--font-display);
+    font-size: var(--iv-text-heading);
+    font-weight: 800;
+    font-stretch: 108%;
+    letter-spacing: -0.035em;
+    line-height: 0.94;
+    text-wrap: balance;
+    text-transform: uppercase;
+  }
+
+  .type-title {
+    font-family: var(--font-display);
+    font-size: var(--iv-text-title);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .type-lead {
+    font-family: var(--font-body);
+    font-size: var(--iv-text-lead);
+    font-weight: 400;
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+
+  .type-body {
+    font-family: var(--font-body);
+    font-size: var(--iv-text-body);
+    font-weight: 400;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+
+  .type-small {
+    font-family: var(--font-body);
+    font-size: var(--iv-text-small);
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .type-label {
+    font-family: var(--font-body);
+    font-size: var(--iv-text-label);
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,46 @@
+:root {
+  --iv-background: #080808;
+  --iv-surface: #121212;
+  --iv-card: #191919;
+  --iv-lime: #b7f34a;
+  --iv-lime-hover: #c9ff69;
+  --iv-white: #ffffff;
+  --iv-muted: #a0a0a0;
+  --iv-border: rgb(255 255 255 / 0.1);
+  --iv-border-strong: rgb(255 255 255 / 0.18);
+  --iv-control: #666666;
+  --iv-danger: #ff8a80;
+  --iv-focus: #b7f34a;
+
+  --iv-text-display: clamp(3.5rem, 8.5vw, 8.5rem);
+  --iv-text-heading: clamp(2.25rem, 5vw, 5rem);
+  --iv-text-title: clamp(1.25rem, 1.8vw, 1.6rem);
+  --iv-text-lead: clamp(1.05rem, 1.4vw, 1.25rem);
+  --iv-text-body: 1rem;
+  --iv-text-small: 0.875rem;
+  --iv-text-label: 0.75rem;
+
+  --iv-container: 1440px;
+  --iv-radius-card: 4px;
+  --iv-ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-background: var(--iv-background);
+  --color-surface: var(--iv-surface);
+  --color-card: var(--iv-card);
+  --color-lime: var(--iv-lime);
+  --color-lime-hover: var(--iv-lime-hover);
+  --color-foreground: var(--iv-white);
+  --color-muted: var(--iv-muted);
+  --color-border: var(--iv-border);
+  --color-border-strong: var(--iv-border-strong);
+  --color-control: var(--iv-control);
+  --color-danger: var(--iv-danger);
+
+  --font-display: var(--font-archivo);
+  --font-body: var(--font-manrope);
+
+  --radius-card: var(--iv-radius-card);
+  --ease-out-expo: var(--iv-ease-out-expo);
+}

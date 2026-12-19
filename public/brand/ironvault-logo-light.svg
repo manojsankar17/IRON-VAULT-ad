@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" fill="none" role="img" aria-labelledby="title">
+  <title id="title">IRONVAULT — Build Your Legacy</title>
+  <g transform="translate(8 28)">
+    <path d="M6 2h52l4 4v52l-4 4H6l-4-4V6z" stroke="#080808" stroke-width="2"/>
+    <rect x="15" y="17" width="9" height="30" fill="#080808"/>
+    <path d="M28 17h9l5 14 5-14h9L44 48h-8L28 17Z" fill="#080808"/>
+  </g>
+  <text x="92" y="64" fill="#080808" font-family="Archivo, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.5">IRONVAULT</text>
+  <text x="94" y="88" fill="#555555" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="4">BUILD YOUR LEGACY.</text>
+</svg>

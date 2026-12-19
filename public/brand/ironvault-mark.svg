@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">IRONVAULT geometric IV monogram</title>
+  <path d="M6 2h52l4 4v52l-4 4H6l-4-4V6z" stroke="#B7F34A" stroke-width="2"/>
+  <rect x="15" y="17" width="9" height="30" fill="#B7F34A"/>
+  <path d="M28 17h9l5 14 5-14h9L44 48h-8L28 17Z" fill="#FFFFFF"/>
+</svg>
