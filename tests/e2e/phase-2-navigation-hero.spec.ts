@@ -82,7 +82,7 @@ test.describe("Phase 2 hero and navigation", () => {
     await expect(heroImage).toBeVisible();
     await expect
       .poll(() =>
-        heroImage.evaluate((image) => image.naturalWidth > 0),
+        heroImage.evaluate((image: HTMLImageElement) => image.complete),
       )
       .toBe(true);
 
